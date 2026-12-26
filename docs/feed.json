@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T15:56:22+08:00",
+ "generated_at": "2026-12-26T15:39:19+08:00",
  "source": {
   "name": "DA Daily Price Index (NCR)",
   "type": "DA_REFERENCE",
-  "report_period": "24 Dec 2026",
+  "report_period": "26 Dec 2026",
   "attribution": "Department of Agriculture - Agribusiness and Marketing Assistance Service",
   "url": "https://www.da.gov.ph/price-monitoring/"
  },
@@ -3786,6 +3786,126 @@
    "unit": "kg",
    "place": "NCR wet markets (average)",
    "observed_on": "2026-12-24",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Bitter Gourd (Ampalaya) (4-5 pcs/kg)"
+  },
+  {
+   "product_id": 1,
+   "amount": 45.69,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Regular Milled (20-40% bran streak)"
+  },
+  {
+   "product_id": 2,
+   "amount": 48.15,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Well Milled (1-19% bran streak)"
+  },
+  {
+   "product_id": 3,
+   "amount": 8.15,
+   "unit": "piece",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Chicken Egg (White, Medium) (56-60 grams/pc)"
+  },
+  {
+   "product_id": 4,
+   "amount": 75.33,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Tomato (Ripe, 15-18 pcs/kg)"
+  },
+  {
+   "product_id": 5,
+   "amount": 151.97,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Red Onion, Local (Medium (13-15 pcs/kg))"
+  },
+  {
+   "product_id": 6,
+   "amount": 380.0,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Garlic, Native/Local (Whole, covered with outer skin, 3.0 cm and 3.9 cm in diam.)"
+  },
+  {
+   "product_id": 7,
+   "amount": 368.5,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Belly (Liempo), Local (Fresh or Chilled)"
+  },
+  {
+   "product_id": 8,
+   "amount": 202.9,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Whole Chicken, Unbranded (Fresh or Chilled, Unbranded)"
+  },
+  {
+   "product_id": 9,
+   "amount": 237.3,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Milkfish (Bangus) (Medium (3-4 pcs/kg))"
+  },
+  {
+   "product_id": 10,
+   "amount": 90.73,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Banana (Lakatan) (Lakatan Variety, Ripe (8-10 pcs/kg))"
+  },
+  {
+   "product_id": 11,
+   "amount": 149.97,
+   "unit": "liter",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Cooking Oil (Coconut) (1 Liter/bottle)"
+  },
+  {
+   "product_id": 12,
+   "amount": 81.26,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Sugar (Refined)"
+  },
+  {
+   "product_id": 13,
+   "amount": 153.7,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Tilapia (Medium (5-6 pcs/kg), Fresh)"
+  },
+  {
+   "product_id": 14,
+   "amount": 297.21,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
+   "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Roundscad (Galunggong), Local (Male, Medium (12-14 pcs/kg), Fresh or Chilled)"
+  },
+  {
+   "product_id": 15,
+   "amount": 96.6,
+   "unit": "kg",
+   "place": "NCR wet markets (average)",
+   "observed_on": "2026-12-26",
    "note": "DA Daily Price Index, NCR: prevailing retail price (average of selected wet markets); Bitter Gourd (Ampalaya) (4-5 pcs/kg)"
   }
  ]
